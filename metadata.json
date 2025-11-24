@@ -1,0 +1,8 @@
+{
+  "name": "HoloEarth: AI & Hand Control",
+  "description": "A futuristic 3D Earth visualization controlled by hand gestures (MediaPipe) with AI-powered educational insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
